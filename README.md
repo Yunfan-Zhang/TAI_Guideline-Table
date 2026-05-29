@@ -268,8 +268,7 @@ If you find this repository useful, please cite our paper:
   title   = {How to Ask the AI: A User Perspective Survey for Large Language Model Prompting},
   author  = {Zhang, Yiqun and Zhang, Yunfan and Zhao, Mingjie and Feng, Sen and Cheung, Yiu-ming},
   journal = {IEEE Transactions on Artificial Intelligence},
-  year    = {2026},
-  note    = {Accepted}
+  year    = {2026}
 }
 ```
 
